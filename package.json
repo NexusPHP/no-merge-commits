@@ -37,7 +37,7 @@
     "@eslint/js": "^10.0.1",
     "@octokit/tsconfig": "^4.0.0",
     "@types/node": "^26.6.12",
-    "@vercel/ncc": "^0.45.0",
+    "@vercel/ncc": "^0.45.1",
     "eslint": "^10.17.0",
     "jiti": "^2.7.0",
     "prettier": "^3.10.2",
